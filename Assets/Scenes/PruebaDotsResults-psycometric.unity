@@ -2099,7 +2099,7 @@ MonoBehaviour:
   aleatorizarOrden: 1
   empezarAlArrancar: 1
   pausaEntreEnsayos: 1
-  idParticipante: ASC
+  idParticipante: ADC
   duracionEstimulo: 4
   sonidoRespuesta: {fileID: 8300000, guid: 11fee4bda56ca344592e577dc6512378, type: 3}
   sonidoDesaparece: {fileID: 0}

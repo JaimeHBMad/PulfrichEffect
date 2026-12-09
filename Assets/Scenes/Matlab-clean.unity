@@ -1544,7 +1544,7 @@ MonoBehaviour:
   speed: 0.2
   textureProperty: _UnlitColorMap
   controlPorTeclas: 1
-  pasoGrande: 0.002
+  pasoGrande: 0.0015
   saltoIzquierda: {fileID: 286787260787268193, guid: 8d74e61ba52c4e04c9feccf94a736e16, type: 3}
   saltoDerecha: {fileID: -5527881469856226939, guid: 8d74e61ba52c4e04c9feccf94a736e16, type: 3}
   ojoVisible: 1
@@ -2065,7 +2065,7 @@ MonoBehaviour:
   speed: 0.2
   textureProperty: _UnlitColorMap
   controlPorTeclas: 1
-  pasoGrande: 0.0025
+  pasoGrande: 0.0015
   saltoIzquierda: {fileID: 286787260787268193, guid: 8d74e61ba52c4e04c9feccf94a736e16, type: 3}
   saltoDerecha: {fileID: -5527881469856226939, guid: 8d74e61ba52c4e04c9feccf94a736e16, type: 3}
   ojoVisible: 1

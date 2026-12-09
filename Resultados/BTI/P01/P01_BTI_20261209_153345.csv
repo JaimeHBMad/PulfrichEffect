@@ -1,0 +1,7 @@
+﻿ensayo;densidad_optica;condicion_inicial_uv;desfase_inicial_uv;desfase_final_uv;num_ajustes;tiempo_s;velocidad_barras;velocidades_pares;num_pares;num_barras;semilla;ojos_movidos;paso_grande_uv;paso_pequeno_uv;limite_uv
+1;0;0,002000;0,002000;0,006400;12;8,144;0,1;0,1|0,1;2;70|70;112|112;Ambos;0,0005;0,0001;0,1
+2;-0,2;-0,002000;-0,002000;-0,002500;35;12,665;;;;;;;;;
+3;0,2;-0,002000;-0,002000;0,001000;6;3,333;;;;;;;;;
+4;0;0,002000;0,002000;0,002000;0;0,266;;;;;;;;;
+5;0;-0,002000;-0,002000;-0,002000;0;0,253;;;;;;;;;
+6;0,2;0,002000;0,002000;0,005000;6;2,065;;;;;;;;;

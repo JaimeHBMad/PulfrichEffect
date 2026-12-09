@@ -129,6 +129,7 @@ GameObject:
   m_Component:
   - component: {fileID: 32434396}
   - component: {fileID: 32434395}
+  - component: {fileID: 32434398}
   - component: {fileID: 32434397}
   m_Layer: 0
   m_Name: BTIManager
@@ -164,17 +165,17 @@ MonoBehaviour:
   desfasesIniciales:
   - 0
   variacionInicial: 0
-  repeticiones: 4
-  totalEnsayos: 20
-  pasoGrande: 0.0005
-  pasoPequeno: 0.0001
+  repeticiones: 3
+  totalEnsayos: 15
+  pasoGrande: 0.0015
+  pasoPequeno: 0.0005
   limiteDesfase: 0.1
   ojosQueSeMueven: 0
   aleatorizarOrden: 1
   empezarAlArrancar: 1
   faseInicialAleatoria: 1
   pausaEntreEnsayos: 1
-  idParticipante: JHB
+  idParticipante: MTS
   sonidoConfirmar: {fileID: 8300000, guid: 11fee4bda56ca344592e577dc6512378, type: 3}
   sonidoFin: {fileID: 8300000, guid: c794798c7df2ccc44bae73379099f36c, type: 3}
   volumenSonidos: 1
@@ -291,6 +292,43 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &32434398
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 32434394}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 12dec6d7089c161418fb9ad9dcd89214, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PruebaBTINulling
+  Filtro: {fileID: 0}
+  pares: []
+  densidadesOpticas:
+  - -0.2
+  - 0
+  - 0.2
+  desfasesIniciales:
+  - -0.002
+  - 0.002
+  variacionInicial: 0
+  repeticiones: 5
+  totalEnsayos: 30
+  pasoGrande: 0.0005
+  pasoPequeno: 0.0001
+  limiteDesfase: 0.01
+  ojosQueSeMueven: 0
+  aleatorizarOrden: 1
+  empezarAlArrancar: 1
+  faseInicialAleatoria: 1
+  pausaEntreEnsayos: 1
+  idParticipante: P01
+  sonidoConfirmar: {fileID: 0}
+  sonidoFin: {fileID: 0}
+  volumenSonidos: 1
+  fuenteAudio: {fileID: 0}
 --- !u!1 &42013907
 GameObject:
   m_ObjectHideFlags: 0

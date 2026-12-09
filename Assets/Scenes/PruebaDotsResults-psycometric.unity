@@ -2093,13 +2093,13 @@ MonoBehaviour:
   - 0.025
   - 0.05
   - 0.1
-  repeticiones: 6
-  totalEnsayos: 42
+  repeticiones: 8
+  totalEnsayos: 56
   densidadOptica: 0
   aleatorizarOrden: 1
   empezarAlArrancar: 1
   pausaEntreEnsayos: 1
-  idParticipante: ADC
+  idParticipante: JHB
   duracionEstimulo: 4
   sonidoRespuesta: {fileID: 8300000, guid: 11fee4bda56ca344592e577dc6512378, type: 3}
   sonidoDesaparece: {fileID: 0}

@@ -145,7 +145,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 32434394}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: dd317da687c9a6947bb427862eba9b37, type: 3}
   m_Name: 
@@ -299,36 +299,41 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 32434394}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 12dec6d7089c161418fb9ad9dcd89214, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PruebaBTINulling
-  Filtro: {fileID: 0}
-  pares: []
+  Filtro: {fileID: 1859744565}
+  pares:
+  - izquierdo: {fileID: 1834350259}
+    derecho: {fileID: 1244108309}
+  - izquierdo: {fileID: 731027047}
+    derecho: {fileID: 1076148505}
   densidadesOpticas:
-  - -0.2
+  - -0.3
+  - -0.15
   - 0
-  - 0.2
+  - 0.15
+  - 0.3
   desfasesIniciales:
-  - -0.002
-  - 0.002
+  - 0
   variacionInicial: 0
-  repeticiones: 5
-  totalEnsayos: 30
-  pasoGrande: 0.0005
-  pasoPequeno: 0.0001
-  limiteDesfase: 0.01
+  repeticiones: 3
+  totalEnsayos: 15
+  pasoGrande: 0.0015
+  pasoPequeno: 0.0005
+  limiteDesfase: 0.001
   ojosQueSeMueven: 0
   aleatorizarOrden: 1
   empezarAlArrancar: 1
   faseInicialAleatoria: 1
   pausaEntreEnsayos: 1
-  idParticipante: P01
-  sonidoConfirmar: {fileID: 0}
-  sonidoFin: {fileID: 0}
+  idParticipante: ADC
+  sonidoConfirmar: {fileID: 8300000, guid: 11fee4bda56ca344592e577dc6512378, type: 3}
+  sonidoFin: {fileID: 8300000, guid: c794798c7df2ccc44bae73379099f36c, type: 3}
   volumenSonidos: 1
-  fuenteAudio: {fileID: 0}
+  fuenteAudio: {fileID: 32434397}
 --- !u!1 &42013907
 GameObject:
   m_ObjectHideFlags: 0
@@ -806,6 +811,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1002071663}
+  - {fileID: 1834350252}
   - {fileID: 731027040}
   m_Father: {fileID: 675236414}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -874,7 +880,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 923c5665e3b00b14aa91455cc32fae27, type: 2}
+  - {fileID: 2100000, guid: 79fd8f0238a35f44d9a7498758a4c4af, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -915,8 +921,8 @@ Transform:
   m_GameObject: {fileID: 573523763}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.70710677, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: 0.00000029802322, y: 0.5, z: -4.5}
-  m_LocalScale: {x: 1, y: 3, z: 24}
+  m_LocalPosition: {x: 0.00000029802322, y: 1.75, z: -4.5}
+  m_LocalScale: {x: 1, y: 6, z: 24}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 920663819}
@@ -1558,7 +1564,7 @@ MonoBehaviour:
   m_ActionEvents:
   - m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 32434395}
+      - m_Target: {fileID: 32434398}
         m_TargetAssemblyTypeName: PruebaBTINulling, Assembly-CSharp
         m_MethodName: SaltoIzquierdaGrande
         m_Mode: 0
@@ -1574,7 +1580,7 @@ MonoBehaviour:
     m_ActionName: User/BigL
   - m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 32434395}
+      - m_Target: {fileID: 32434398}
         m_TargetAssemblyTypeName: PruebaBTINulling, Assembly-CSharp
         m_MethodName: SaltoIzquierdaPequeno
         m_Mode: 0
@@ -1590,7 +1596,7 @@ MonoBehaviour:
     m_ActionName: User/SmallL
   - m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 32434395}
+      - m_Target: {fileID: 32434398}
         m_TargetAssemblyTypeName: PruebaBTINulling, Assembly-CSharp
         m_MethodName: SaltoDerechaGrande
         m_Mode: 0
@@ -1606,7 +1612,7 @@ MonoBehaviour:
     m_ActionName: User/BigR
   - m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 32434395}
+      - m_Target: {fileID: 32434398}
         m_TargetAssemblyTypeName: PruebaBTINulling, Assembly-CSharp
         m_MethodName: SaltoDerechaPequeno
         m_Mode: 0
@@ -1622,7 +1628,7 @@ MonoBehaviour:
     m_ActionName: User/SmallR
   - m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 32434395}
+      - m_Target: {fileID: 32434398}
         m_TargetAssemblyTypeName: PruebaBTINulling, Assembly-CSharp
         m_MethodName: Confirmar
         m_Mode: 0
@@ -1725,6 +1731,7 @@ GameObject:
   - component: {fileID: 731027042}
   - component: {fileID: 731027041}
   - component: {fileID: 731027046}
+  - component: {fileID: 731027047}
   m_Layer: 0
   m_Name: Quad (2)
   m_TagString: Untagged
@@ -1885,7 +1892,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 731027039}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 825f2c61af353654da7e4ff5e596314e, type: 3}
   m_Name: 
@@ -1905,6 +1912,30 @@ MonoBehaviour:
   pasoGrande: 0.003
   saltoIzquierda: {fileID: 286787260787268193, guid: 8d74e61ba52c4e04c9feccf94a736e16, type: 3}
   saltoDerecha: {fileID: -5527881469856226939, guid: 8d74e61ba52c4e04c9feccf94a736e16, type: 3}
+  ojoVisible: 1
+--- !u!114 &731027047
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 731027039}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7af27c23e6ba178499b88bee5222faac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MovementBarsNew4
+  textureWidth: 1024
+  textureHeight: 768
+  seed: 112
+  barCount: 70
+  topColor: {r: 0.40000004, g: 0.40000004, b: 0.40000004, a: 1}
+  bottomColor: {r: 0.45, g: 0.45, b: 0.45, a: 1}
+  barColor: {r: 1, g: 1, b: 1, a: 1}
+  barWidthRange: {x: 0.01, y: 0.02}
+  barLengthRange: {x: 0.3, y: 0.55}
+  speed: 0.1
+  textureProperty: _UnlitColorMap
   ojoVisible: 1
 --- !u!1 &889719556
 GameObject:
@@ -2173,12 +2204,12 @@ GameObject:
   - component: {fileID: 1002071664}
   - component: {fileID: 1002071665}
   m_Layer: 0
-  m_Name: Quad (1)
+  m_Name: Quad (1)_og
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1002071659
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2368,6 +2399,7 @@ GameObject:
   - component: {fileID: 1076148500}
   - component: {fileID: 1076148499}
   - component: {fileID: 1076148504}
+  - component: {fileID: 1076148505}
   m_Layer: 0
   m_Name: Quad (2)
   m_TagString: Untagged
@@ -2528,7 +2560,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1076148497}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 825f2c61af353654da7e4ff5e596314e, type: 3}
   m_Name: 
@@ -2548,6 +2580,30 @@ MonoBehaviour:
   pasoGrande: 0.033
   saltoIzquierda: {fileID: 0}
   saltoDerecha: {fileID: 0}
+  ojoVisible: 2
+--- !u!114 &1076148505
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1076148497}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7af27c23e6ba178499b88bee5222faac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MovementBarsNew4
+  textureWidth: 1024
+  textureHeight: 768
+  seed: 112
+  barCount: 70
+  topColor: {r: 0.40000004, g: 0.40000004, b: 0.40000004, a: 1}
+  bottomColor: {r: 0.45, g: 0.45, b: 0.45, a: 1}
+  barColor: {r: 1, g: 1, b: 1, a: 1}
+  barWidthRange: {x: 0.01, y: 0.02}
+  barLengthRange: {x: 0.3, y: 0.55}
+  speed: 0.1
+  textureProperty: _UnlitColorMap
   ojoVisible: 2
 --- !u!1 &1111451949
 GameObject:
@@ -2895,6 +2951,7 @@ GameObject:
   - component: {fileID: 1244108304}
   - component: {fileID: 1244108303}
   - component: {fileID: 1244108308}
+  - component: {fileID: 1244108309}
   m_Layer: 0
   m_Name: Quad (1)
   m_TagString: Untagged
@@ -3055,7 +3112,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1244108301}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 825f2c61af353654da7e4ff5e596314e, type: 3}
   m_Name: 
@@ -3075,6 +3132,30 @@ MonoBehaviour:
   pasoGrande: 0.033
   saltoIzquierda: {fileID: 0}
   saltoDerecha: {fileID: 0}
+  ojoVisible: 2
+--- !u!114 &1244108309
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1244108301}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7af27c23e6ba178499b88bee5222faac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MovementBarsNew4
+  textureWidth: 1024
+  textureHeight: 768
+  seed: 112
+  barCount: 70
+  topColor: {r: 0.40000004, g: 0.40000004, b: 0.40000004, a: 1}
+  bottomColor: {r: 0.45, g: 0.45, b: 0.45, a: 1}
+  barColor: {r: 1, g: 1, b: 1, a: 1}
+  barWidthRange: {x: 0.01, y: 0.02}
+  barLengthRange: {x: 0.3, y: 0.55}
+  speed: 0.1
+  textureProperty: _UnlitColorMap
   ojoVisible: 2
 --- !u!1 &1442432959 stripped
 GameObject:
@@ -3402,6 +3483,227 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1130913673}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1834350251
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1834350252}
+  - component: {fileID: 1834350258}
+  - component: {fileID: 1834350257}
+  - component: {fileID: 1834350256}
+  - component: {fileID: 1834350255}
+  - component: {fileID: 1834350254}
+  - component: {fileID: 1834350253}
+  - component: {fileID: 1834350259}
+  m_Layer: 0
+  m_Name: Quad (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1834350252
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1834350251}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: -0.66666657, z: 0}
+  m_LocalScale: {x: 2, y: 0.6666667, z: 0.6666667}
+  m_ConstrainProportionsScale: 1
+  m_Children: []
+  m_Father: {fileID: 506077330}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1834350253
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1834350251}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 825f2c61af353654da7e4ff5e596314e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MovementBarsNew3
+  textureWidth: 1024
+  textureHeight: 768
+  seed: 112
+  barCount: 70
+  topColor: {r: 0.40000004, g: 0.40000004, b: 0.40000004, a: 1}
+  bottomColor: {r: 0.40000004, g: 0.40000004, b: 0.40000004, a: 1}
+  barColor: {r: 1, g: 1, b: 1, a: 1}
+  barWidthRange: {x: 0.01, y: 0.02}
+  barLengthRange: {x: 0.3, y: 0.55}
+  speed: 0.1
+  textureProperty: _UnlitColorMap
+  controlPorTeclas: 1
+  pasoGrande: 0.003
+  saltoIzquierda: {fileID: 286787260787268193, guid: 8d74e61ba52c4e04c9feccf94a736e16, type: 3}
+  saltoDerecha: {fileID: -5527881469856226939, guid: 8d74e61ba52c4e04c9feccf94a736e16, type: 3}
+  ojoVisible: 1
+--- !u!114 &1834350254
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1834350251}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d0bf7d5ef1e2be49b8c80b65d3eba3b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MovementBarsNew2
+  textureWidth: 1024
+  textureHeight: 768
+  seed: 112
+  barCount: 70
+  topColor: {r: 0.40000004, g: 0.40000004, b: 0.40000004, a: 1}
+  bottomColor: {r: 0.40000004, g: 0.40000004, b: 0.40000004, a: 1}
+  barColor: {r: 1, g: 1, b: 1, a: 1}
+  barWidthRange: {x: 0.01, y: 0.02}
+  barLengthRange: {x: 0.3, y: 0.55}
+  speed: 0.2
+  textureProperty: _UnlitColorMap
+  controlPorTeclas: 1
+  pasoGrande: 0.0025
+  saltoIzquierda: {fileID: 286787260787268193, guid: 8d74e61ba52c4e04c9feccf94a736e16, type: 3}
+  saltoDerecha: {fileID: -5527881469856226939, guid: 8d74e61ba52c4e04c9feccf94a736e16, type: 3}
+  ojoVisible: 1
+--- !u!114 &1834350255
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1834350251}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35c4d30344cdf0144ac10c9506e54699, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MovementBarsNew
+  textureWidth: 1024
+  textureHeight: 384
+  seed: 1
+  barCount: 22
+  topColor: {r: 0.4, g: 0.4, b: 0.4, a: 1}
+  bottomColor: {r: 0.4, g: 0.4, b: 0.4, a: 1}
+  barColor: {r: 1, g: 1, b: 1, a: 1}
+  barWidthRange: {x: 0.03, y: 0.06}
+  barLengthRange: {x: 0.3, y: 0.6}
+  speed: -0.4
+  textureProperty: _UnlitColorMap
+  ojoVisible: 1
+--- !u!64 &1834350256
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1834350251}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 10210, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &1834350257
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1834350251}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: -876546973899608171, guid: 2bda25ff813c58d4ebe58bf005a7b030, type: 3}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1834350258
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1834350251}
+  m_Mesh: {fileID: 10210, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1834350259
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1834350251}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7af27c23e6ba178499b88bee5222faac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MovementBarsNew4
+  textureWidth: 1024
+  textureHeight: 768
+  seed: 112
+  barCount: 70
+  topColor: {r: 0.40000004, g: 0.40000004, b: 0.40000004, a: 1}
+  bottomColor: {r: 0.45, g: 0.45, b: 0.45, a: 1}
+  barColor: {r: 1, g: 1, b: 1, a: 1}
+  barWidthRange: {x: 0.01, y: 0.02}
+  barLengthRange: {x: 0.3, y: 0.55}
+  speed: 0.1
+  textureProperty: _UnlitColorMap
+  ojoVisible: 1
 --- !u!1 &1859744559
 GameObject:
   m_ObjectHideFlags: 0

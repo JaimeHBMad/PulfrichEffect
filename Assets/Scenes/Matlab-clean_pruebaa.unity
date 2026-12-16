@@ -323,13 +323,13 @@ MonoBehaviour:
   totalEnsayos: 15
   pasoGrande: 0.0015
   pasoPequeno: 0.0005
-  limiteDesfase: 0.001
+  limiteDesfase: 1
   ojosQueSeMueven: 0
   aleatorizarOrden: 1
   empezarAlArrancar: 1
   faseInicialAleatoria: 1
   pausaEntreEnsayos: 1
-  idParticipante: ADC
+  idParticipante: CLN
   sonidoConfirmar: {fileID: 8300000, guid: 11fee4bda56ca344592e577dc6512378, type: 3}
   sonidoFin: {fileID: 8300000, guid: c794798c7df2ccc44bae73379099f36c, type: 3}
   volumenSonidos: 1

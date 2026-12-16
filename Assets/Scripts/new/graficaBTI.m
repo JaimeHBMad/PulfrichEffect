@@ -16,7 +16,7 @@
 clear; clc; close all;
 
 %% ---------- Configuración ----------
-carpeta = 'C:\Users\Surevision_1\TestJaime_HDRP\Resultados\BTI\MTS';   % <-- cambia esto
+carpeta = 'C:\Users\Surevision_1\TestJaime_HDRP\Resultados\BTI\CLN';   % <-- cambia esto
 archivo = '';                % vacío = el CSV más reciente; con o sin .csv
 unidad  = 'ms';              % 'ms' = retraso temporal, 'uv' = desfase tal cual lo guarda Unity
 mostrarDispersion = false;   % true = barras de ± desviación típica en cada OD
